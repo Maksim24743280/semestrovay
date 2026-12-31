@@ -1,0 +1,7 @@
+target/
+logs/
+converter_data.json
+.idea/
+*.iml
+.vscode/
+*.class
